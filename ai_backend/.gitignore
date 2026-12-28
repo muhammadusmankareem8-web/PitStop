@@ -1,0 +1,7 @@
+.venv/
+.env*
+__pycache__/
+.vercel/
+*.pyc
+pk_repairs.json
+*.pbf

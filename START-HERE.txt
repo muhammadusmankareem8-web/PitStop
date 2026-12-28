@@ -1,0 +1,28 @@
+PITSTOP   /   Team source handoff                         26 December 2026
+=========================================================================
+
+USMAN  |  Apne laptop par final ZIP banane ke liye
+1. Extract All se package ko alag folder mein nikalein. Original app folder
+   E:\PitStop-AI\pitstop1 ko replace na karein.
+2. Make-Team-ZIP.cmd double-click karein. Python 3.11+ chahiye. Ye latest
+   app-debug.apk, matching Dart files, pubspec aur available lockfile
+   original folder se read karta hai. Baqi files is package se aati hain.
+3. Enter = Firebase templates only. Sirf trusted developer team ke liye
+   YES likhne par actual Firebase CLIENT files bhi copy hongi. Inmein
+   app identifiers aur client API keys hain. Gemini key ya admin credentials
+   include na karein. APK mein bhi Firebase client configuration hoti hai.
+4. Verified ZIP ke baad PitStop folder ke bahar PitStop-Team-With-APK-*.zip
+   milegi. Share karne se pehle file list aur local edits check karein.
+   Is program se koi file upload nahi hoti. APK ki signing ya latest code
+   se exact match automatically verify nahi hota.
+
+TESTER  |  Mobile par chalana
+APK/app-debug.apk final laptop ZIP mein hogi. Source-only download mein
+APK nahi hai. Apni team ki verified APK install karein aur docs folder
+ki PDF follow karein. CSV mein apne test results likhein. Apna account
+banayein. AI ke liye project owner se account approval lein.
+Testing ke liye dummy documents, bills aur vehicle details use karein.
+
+DEVELOPER  |  Source se chalana
+README.md mein Android, Firebase, local Python, Vercel aur tests ke steps
+hain. App source pitstop1 mein hai. Backend source ai_backend mein hai.
